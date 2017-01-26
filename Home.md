@@ -2,7 +2,7 @@
 
 ##Please refer to the [GOATstack repo](https://github.com/projectSHAI/GOATstack/wiki) for in depth documentation.
 
-###In the GOATstack wiki you can expect to find documents which will go over the following:
+#####In the GOATstack wiki you can expect to find documents which will go over the following:
 
 1) Design philosophies.
 
